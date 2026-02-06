@@ -1,0 +1,8 @@
+{
+  "name": "Phenium Time",
+  "description": "Rastreamento técnico profissional de tempo e análise de produtividade com estética blueprint marítima de alta performance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
